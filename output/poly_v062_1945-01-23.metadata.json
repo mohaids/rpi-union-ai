@@ -1,0 +1,28 @@
+{
+  "page_stats": [
+    {
+      "page_id": 0,
+      "num_blocks": 69
+    },
+    {
+      "page_id": 1,
+      "num_blocks": 75
+    },
+    {
+      "page_id": 2,
+      "num_blocks": 18
+    },
+    {
+      "page_id": 3,
+      "num_blocks": 89
+    },
+    {
+      "page_id": 4,
+      "num_blocks": 59
+    },
+    {
+      "page_id": 5,
+      "num_blocks": 82
+    }
+  ]
+}
